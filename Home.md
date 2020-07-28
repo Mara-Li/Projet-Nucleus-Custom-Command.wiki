@@ -10,7 +10,7 @@ A noter que la majorité des ID ici sont celles du serveurs, donc penser bien à
 
 Nous avons donc :
 
-* Le groupe "ungrouped", qui contient des commandes "fun" et d'aide. 
+* Le groupe "misc", qui contient des commandes "fun" et d'aide, avec des commandes d'administration sans aucun trigger (notamment des commandes qui suppriment automatiquement, ou basé sur les réactions à des messages). 
 
 * Le dossier pour les notes, qui a été pris entièrement depuis le serveurs officiels de YAGPD. Il est composé de deux parties : 
 
