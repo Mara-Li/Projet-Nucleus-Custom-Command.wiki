@@ -3,6 +3,7 @@ All these command use dictionnary, so it will not have much space. YEAY !
 # Delreroll
 
 **Trigger** : command
+
 **Usage** : `$delchar name/ID`
 
 > Supprime un personnage (joueur ou reroll) de la base de donnée.
@@ -10,6 +11,7 @@ All these command use dictionnary, so it will not have much space. YEAY !
 # Getchar
 
 **Trigger** : Command
+
 **Usage** : `$getchar (-all|stats|implant) (-ID id)`
 
 > - Les arguments sont optionnels. 
@@ -18,6 +20,7 @@ All these command use dictionnary, so it will not have much space. YEAY !
 # Getreroll
 
 **Trigger** : Command
+
 **Usage** : `$getreroll name (-stats|-implant)`
 
 > - Nom obligatoire. 
@@ -26,6 +29,7 @@ All these command use dictionnary, so it will not have much space. YEAY !
 # Setreroll
 
 **Trigger** : Command
+
 **Usage** :
 * All : `$setreroll name -all force implant_force endurance implant_force agilité implant_agilité précision implant_précision intelligence implant_intelligence karma`
 * Stats : `$setreroll name -stats force endurance agilité précision intelligence karma`
@@ -37,6 +41,7 @@ All these command use dictionnary, so it will not have much space. YEAY !
 # Setchar
 
 **Trigger** : Command
+
 **Usage** :
 * All : `$setchar -all (-ID id) force implant_force endurance implant_force agilité implant_agilité précision implant_précision intelligence implant_intelligence karma `
 * Stats : `$setchar -stats (-ID id) force endurance agilité précision intelligence karma`
