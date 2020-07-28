@@ -7,7 +7,7 @@ Toutes ses commandes utilisent des dictionnaires ou des listes, sauf pour l'ouve
 
 # ADMIN
 
-**Trigger : ** Command
+**Trigger :** Command
 
 **Usage :**
 
@@ -26,7 +26,7 @@ Toutes ses commandes utilisent des dictionnaires ou des listes, sauf pour l'ouve
 
 # Item
 
-**Trigger : ** Command
+**Trigger :** Command
 
 **Usage :**
 
@@ -60,8 +60,8 @@ Type que doit être `value` :
 
 # Open & close
 
-**Trigger : ** Regex `\$(close|open)`
-**Usage : ** `$close` ou `$open`
+**Trigger :** Regex `\$(close|open)`
+**Usage :** `$close` ou `$open`
 
 > - Ouvre ou ferme la boutique.
 > - Si la boutique est fermée, les utilisateurs ne peuvent ni vendre ou acheter. 
@@ -80,7 +80,7 @@ Type que doit être `value` :
 
 # Sell
 
-**Trigger : ** Command
+**Trigger :** Command
 
 **Usage :** `$sell "name" amount`
 
@@ -98,7 +98,7 @@ Type que doit être `value` :
 
 **Trigger :** Command
 
-**Usage : ** `$money`
+**Usage :** `$money`
 
 > Affiche le porte monnaie de l'utilisateur. 
 
@@ -106,7 +106,7 @@ Type que doit être `value` :
 
 **Trigger :** Command
 
-**Usage : ** `$vn -(add|use) (-armes?|modules?|BC|LC|SF|CU|bc|lc|cb|sf|cu) "value"`
+**Usage :** `$vn -(add|use) (-armes?|modules?|BC|LC|SF|CU|bc|lc|cb|sf|cu) "value"`
 
 **Indication sur la valeur : ** 
 * <u>Armes & module</u>: nom
@@ -117,9 +117,9 @@ Type que doit être `value` :
 
 # Craft
 
-**Trigger : ** Command
+**Trigger :** Command
 
-**Usage : ** `$(craft|use) (#nom) (quantité) "nom"`
+**Usage :** `$(craft|use) (#nom) (quantité) "nom"`
 
 Pour Use, quantité peut être `all` ce qui permet d'utiliser tous les objets directement. 
 
