@@ -108,13 +108,13 @@ All command here can work as stand alone. That's why there are ungrouped.
 
 # play or skip : 
 
-**Trigger : ** Reaction added/removed
+**Trigger :** Reaction added/removed
 
 > Edit un message de YAG, et rajoute l'utilisateur dans l'embed. Permet d'indiquer rapidement les roles des membres sur le message.
 
 # rm player guide : 
 
-**Trigger : ** Reaction added / Removed
+**Trigger :** Reaction added / Removed
 
 > Envoie un message aux personnes choisissant d'être joueur, avec un guide pour ne pas être perdu dans les channels.
 
