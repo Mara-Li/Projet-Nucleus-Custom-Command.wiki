@@ -6,25 +6,25 @@ Important : Dès que le contenu dépasse plus d'un mot, les chaînes doivent êt
 
 ## Ecrire une note :
 
-**Trigger : ** Command
+**Trigger :** Command
 
-**Usage : ** `$notes "titre" "contenu"`
+**Usage :** `$notes "titre" "contenu"`
 
 
 
 ## Obtenir une note :
 
-**Trigger : ** Command
+**Trigger :** Command
 
-**Usage : ** `$get "titre"`
+**Usage :** `$get "titre"`
 
 
 
 ## Supprimer une note 
 
-**Trigger : ** Command
+**Trigger :** Command
 
-**Usage : **` $del <titre>`
+**Usage :**` $del <titre>`
 
 
 
@@ -32,7 +32,7 @@ Important : Dès que le contenu dépasse plus d'un mot, les chaînes doivent êt
 
 **Trigger :** Command
 
-**Usage : ** `$list`
+**Usage :** `$list`
 
 
 
@@ -44,9 +44,9 @@ Les notes personnels sont envoyées en DM à la personne l'ayant écrite et la d
 
 ## Ecrire une note
 
-**Trigger : ** Command
+**Trigger :** Command
 
-**Usage : ** `$noteperso "titre" "contenu"`
+**Usage :** `$noteperso "titre" "contenu"`
 
 
 
@@ -54,7 +54,7 @@ Les notes personnels sont envoyées en DM à la personne l'ayant écrite et la d
 
 **Trigger :** Command
 
-**Usage : ** `$getperso "titre"`
+**Usage :** `$getperso "titre"`
 
 
 
@@ -68,6 +68,6 @@ Les notes personnels sont envoyées en DM à la personne l'ayant écrite et la d
 
 ## Obtenir la liste des notes 
 
-**Trigger : ** Command
+**Trigger :** Command
 
-**Usage : ** `$listperso`
+**Usage :** `$listperso`
