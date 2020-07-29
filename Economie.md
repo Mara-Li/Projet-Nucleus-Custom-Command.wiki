@@ -5,7 +5,7 @@ Pour les admins, l'user peut être un reroll, en ajoutant `#`à la place de `use
 
 Toutes ses commandes utilisent des dictionnaires ou des listes, sauf pour l'ouverture / fermeture du shop, qui est une simple entrée de BD. 
 
-# ADMIN
+# Admin
 
 **Trigger :** Command
 
@@ -61,6 +61,7 @@ Type que doit être `value` :
 # Open & close
 
 **Trigger :** Regex `\$(close|open)`
+
 **Usage :** `$close` ou `$open`
 
 > - Ouvre ou ferme la boutique.
@@ -70,15 +71,15 @@ Type que doit être `value` :
 >
 > 
 
-# Inventory
+# Inventaire
 
 **Trigger :** Command
 
 **Usage :** `$inv (optional page)`
 
+# Achat et vente :
 
-
-# Sell
+## Sell
 
 **Trigger :** Command
 
@@ -86,7 +87,7 @@ Type que doit être `value` :
 
 
 
-# Buy
+## Buy
 
 **Trigger :** Command
 
