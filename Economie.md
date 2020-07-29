@@ -41,12 +41,12 @@ Toutes ses commandes utilisent des dictionnaires ou des listes, sauf pour l'ouve
 * `$item -edit "name" -(price|sell|stock|sii|desc|rbuy|rsell) "value"`
 
 Type que doit être `value` : 
-* <u>Prix : </u> :  nombre. 
-* <u>Vendre </u> : `0` ou un nombre.
+* <u>Prix :</u> nombre. 
+* <u>Vendre</u> : `0` ou un nombre.
 * <u>Stock</u> :  `inf` ou un nombre
 * <u>SII</u> : true ou false
 * <u>desc</u> : Chaîne de caractère.
-* <u> rbuy & rsell </u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs. 
+* <u> rbuy & rsell</u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs. 
 
 # Store
 
@@ -109,7 +109,7 @@ Type que doit être `value` :
 
 **Usage :** `$vn -(add|use) (-armes?|modules?|BC|LC|SF|CU|bc|lc|cb|sf|cu) "value"`
 
-**Indication sur la valeur : ** 
+**Indication sur la valeur :**
 * <u>Armes & module</u>: nom
 * <u> Implant :</u> Quantité 
 
