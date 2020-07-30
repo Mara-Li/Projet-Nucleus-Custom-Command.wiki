@@ -174,6 +174,7 @@ Pour les rerolls, il faut ajouter `#nom` avant d'indiquer la quantité et le nom
 	-  Les armes : `?search faible arme(s)`
 	-  Les armes biologiques : `?search faible "arme bio"`
 	-  Les analgésiques : `?search faible analgésique`
+  - Pour les objets seuls, ce sont exactement les mêmes variables que pour les objets hauts de gammes. 
 
 > Cette commande permet de récupérer la description (et UNIQUEMENT la description) d'un objet.
 > Elle permet aussi de récupérer les messages avec les catégories d'objets.
