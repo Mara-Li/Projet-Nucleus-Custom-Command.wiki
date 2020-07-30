@@ -1,52 +1,52 @@
 All command here can work as stand alone. That's why there are ungrouped.
 
-# Pins 
+# Pins
 
 **Trigger** : Command
 
 **Usage** : `$pins`
 
-> Le bot envoie juste un gif. 
+> Le bot envoie juste un gif.
 
-# Instruction 
+# Instruction
 
 **Trigger** : Command
 
 **Usage** : `$instruction`
 
-> Commande réservée aux administrateur, elle envoie un message à une personne mentionnée qui lui indique quoi faire une fois que son perso a été validé. 
+> Commande réservée aux administrateur, elle envoie un message à une personne mentionnée qui lui indique quoi faire une fois que son perso a été validé.
 
 # Bloc
 
 **Trigger** : Command
 
 **Usage** : `-bloc`
-> La partie code de la commande précédente. Ce code contient tout ce qui doit être mis pour résumé son personnage. 
+> La partie code de la commande précédente. Ce code contient tout ce qui doit être mis pour résumé son personnage.
 
-# Delete HRP message 
+# Delete HRP message
 
 **Trigger** : Regex `^\((.*)`
 
 **Usage** : /
-> Supprime tout le HRP dans les channels RP, c'est à dire toutes les commandes commençant par une parenthèse. 
+> Supprime tout le HRP dans les channels RP, c'est à dire toutes les commandes commençant par une parenthèse.
 
-# Quoting By link 
+# Quoting By link
 
 *Source : The YAGPDB server*
 **Trigger** : Regex `https://discordapp.com/channels\/(\d+)\/(\d+)\/(\d+)`
 
 **Usage** : Send a message with a discord link message in the server.
-> Le bot envoie un message citant le message dont le lien a été posté. Il peut même citer les embed de divers bots. 
+> Le bot envoie un message citant le message dont le lien a été posté. Il peut même citer les embed de divers bots.
 
-# End 
+# End
 
 **Trigger** : Command
 
 **Usage** : `$end`
 
-> Le bot envoie une ligne dans le channel où il a été trigger. 
+> Le bot envoie une ligne dans le channel où il a été trigger.
 
-# Edit 
+# Edit
 
 **Trigger** : Command
 
@@ -54,7 +54,7 @@ All command here can work as stand alone. That's why there are ungrouped.
 > Permet d'éditer un message de YAG, dont des embed.
 >
 > Source : https://github.com/Jo3-L/yagpdb-cc
-> Voir au dessus pour plus d'information. 
+> Voir au dessus pour plus d'information.
 
 # Google:
 
@@ -64,7 +64,7 @@ All command here can work as stand alone. That's why there are ungrouped.
 
 **Usage** : `$google <things to search>`
 
-> Permet d'envoyer une recherche google à quelqu'un. 
+> Permet d'envoyer une recherche google à quelqu'un.
 
 # AFK
 
@@ -72,7 +72,7 @@ All command here can work as stand alone. That's why there are ungrouped.
 
 **Usage** : `-afk -d duration (en heure) <raison>`
 
-> Permet de donner le rôle AFK à quelqu'un durant x temps, avec une raison optionnel. Un message indiquant son absence est envoyé dans un channel, et le message est automatiquement supprimé si la personne supprime son AFK (avec la commande) ou sort naturellement de l'AFK. 
+> Permet de donner le rôle AFK à quelqu'un durant x temps, avec une raison optionnel. Un message indiquant son absence est envoyé dans un channel, et le message est automatiquement supprimé si la personne supprime son AFK (avec la commande) ou sort naturellement de l'AFK.
 
 # Viewafk
 
@@ -88,7 +88,7 @@ All command here can work as stand alone. That's why there are ungrouped.
 
 **Usage** : `?(snippet|all|help|bouclier|horloge|notes|ticket|charge|position|dégâts|dégât|dégat|dégat|dés|résumé|arme|armes)`
 
-> Donne certaines informations en rapport avec le nom. Affiche parfois des messages du serveur. 
+> Donne certaines informations en rapport avec le nom. Affiche parfois des messages du serveur.
 
 # Support help
 
@@ -96,7 +96,7 @@ All command here can work as stand alone. That's why there are ungrouped.
 
 **Usage : ** `?(malus|soin|poison|support)`
 
-> Analogue à la précédente commande, mais était trop longue pour y être rajouté. Donne les infos sur les résultats des supports/altérations, pour tous les résultats possibles. 
+> Analogue à la précédente commande, mais était trop longue pour y être rajouté. Donne les infos sur les résultats des supports/altérations, pour tous les résultats possibles.
 
 # Delete emoji
 
@@ -106,15 +106,25 @@ All command here can work as stand alone. That's why there are ungrouped.
 
 > Supprime les émoji "solitaire".
 
-# play or skip : 
+# play or skip :
 
 **Trigger :** Reaction added/removed
 
 > Edit un message de YAG, et rajoute l'utilisateur dans l'embed. Permet d'indiquer rapidement les roles des membres sur le message.
 
-# rm player guide : 
+# rm player guide :
 
 **Trigger :** Reaction added / Removed
 
 > Envoie un message aux personnes choisissant d'être joueur, avec un guide pour ne pas être perdu dans les channels.
 
+# Content :
+
+**Trigger** : Command
+
+**Usage** : `$content <id>`
+Pour récupérer un message d'un autre channel : `$content -chan <id> <message id>`
+
+> Permet de récupérer, en format "code" le contenu d'un message, qui peut être un embed ou un message "normal".
+> Attention, la commande bug sur les messages contenant à la fois un embed et un message texte.
+> Le message va se supprimer après 3 minutes. Pratique sur les gros sujets très suivi.

@@ -132,8 +132,48 @@ Pour les rerolls, il faut ajouter `#nom` avant d'indiquer la quantité et le nom
 >
 > Cette dernière est d'ailleurs optionnelle. Non précisé, elle sera de 1. La commande `$use` permet de retirer l'objet de l'inventaire, en précisant un montant ou non.
 >
-> Le bot est sensible aux fautes d'orthographes et de frappes. Il est donc possible que vous ayez un affichage doublé pour le même objet si vous avez fait une erreur d''orthographe ou de frappe. 
+> Le bot est sensible aux fautes d'orthographes et de frappes. Il est donc possible que vous ayez un affichage doublé pour le même objet si vous avez fait une erreur d''orthographe ou de frappe.
 >
 > *Il est impossible de vérifier toutes les orthographes possibles pour chaque objet, faites donc attention.*
 >
 > Le bot n'est pas sensible à la casse : une fonction permet de mettre automatiquement la première lettre en majuscule, c'est ce qui est fait ici.
+
+# Recherche :
+
+**Trigger** : Regex `?search`
+
+**Usage** : BEAUCOUP.
+-  **Inventaire** : `?search inventaire`
+- **Composant** : `?search composant`
+  - Biocomposant : `?search bc`
+	- Cellule bionotropique : `?search cb`
+  - Cellule cytomorphe : `?search lc`
+  - Substrat ferreux : `?search sf`
+  - Composant universel : `?search cu`
+- **Analgésique** : `?search analgésique`
+	- Rixolam : `?search rixolam`
+	- Bandage : `?search bandage(s)`
+	- Eufyrusant : `?search eufy(rusant)`
+	- Implant : `?search "Implant(s) temporaire(s)"`
+	- Soma : `?search soma`
+	- Injection Eufyrusant : `?search Eufy(rusant)`
+	- Sirop de betapropyl : `?search (sirop|betapropyl|("sirop de betapropyl"))`
+	- Xenox : `?search xenox`
+- **Armes biologiques** : `?search "Arme biologique"`
+	-  Grenade Nécrotique : `?search (grenade|grenade nécrotique|nécro)`
+	-  Liquide antifongique :`?search (antifongique|liquide|"liquide antifongique")`
+	-  Gaz anesthésiant de combat : `?search (anesthésiant|gaz|"gaz anesthésiant")`
+	-  Sang Etherique : `?search ("sang éthérique"|sang|éthérique)`
+	-  Huile carotoxinique : `?search (huile|carotonixique|caro|"huile carotoxinique")`
+	-  Huile digestive : `?search (huile|digestive|"huile digestive"`
+- **Armes** : `?search arme`
+- **Modules** : `?search module`
+- **Implants** : `?search implants`
+- **Charges** : `?search charge`
+- **Objet à bas coût** : `?search faible`
+	-  Les armes : `?search faible arme(s)`
+	-  Les armes biologiques : `?search faible "arme bio"`
+	-  Les analgésiques : `?search faible analgésique`
+
+> Cette commande permet de récupérer la description (et UNIQUEMENT la description) d'un objet.
+> Elle permet aussi de récupérer les messages avec les catégories d'objets.
