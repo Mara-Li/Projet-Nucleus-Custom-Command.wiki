@@ -18,7 +18,7 @@ Fun : c'est la seule commande qui n'utilise pas de dictionnaire avec le temps, s
 
 **Trigger :** Command
 
-**Usage :** 
+**Usage :**
 
 * <u> Arme :</u>`$recharge -(fusil|fusil2|pistolet|pistolet2|canon)`
 * <u> Compétence :</u> `$recharge -(attaque|support) "name"`
@@ -28,8 +28,8 @@ Il faut :
 * Pistolet : 2 PA
 * Fusil : 4 PA
 * Canon : 8 PA
-* Compétence d'attaque : 8 PA
-* Compétence de support : 12 PA (les altération durent 6 PA, et le cooldown 6PA.)
+* Compétence d'attaque : 4 PA
+* Compétence de support : 6 PA (les altération durent 6 PA, et le cooldown 6PA.)
 
 
 
@@ -59,7 +59,7 @@ Il faut :
 
 **Usage :** `$turn (random argument optional)`
 
-> Reset pour tout les membres du groupe les PA, et rajoute +1 au nombre de turn, sauf si un argument est passé en paramètre. Dans ce cas, le tour retourne à 1. 
+> Reset pour tout les membres du groupe les PA, et rajoute +1 au nombre de turn, sauf si un argument est passé en paramètre. Dans ce cas, le tour retourne à 1.
 
 # Delweapon
 
@@ -70,4 +70,3 @@ Il faut :
 
 
 > Permet de supprimer dans la base de données toutes les données des armes relative à la personne passée en paramètre.
-
