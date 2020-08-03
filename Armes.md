@@ -20,8 +20,8 @@ Fun : c'est la seule commande qui n'utilise pas de dictionnaire avec le temps, s
 
 **Usage :**
 
-* <u> Arme :</u>`$recharge -(fusil|fusil2|pistolet|pistolet2|canon)`
-* <u> Compétence :</u> `$recharge -(attaque|support) "name"`
+* <u> Arme :</u>`$recharge (fusil|fusil2|pistolet|pistolet2|canon)`
+* <u> Compétence :</u> `$competence (long|court) "name"`
 
 Il faut :
 
@@ -29,7 +29,7 @@ Il faut :
 * Fusil : 4 PA
 * Canon : 8 PA
 * Compétence d'attaque : 4 PA
-* Compétence de support : 6 PA (les altération durent 6 PA, et le cooldown 6PA.)
+* Compétence de support : 8 PA (les altération durent 4 PA, et le cooldown 4PA.)
 
 
 
