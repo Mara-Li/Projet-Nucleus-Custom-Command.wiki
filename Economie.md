@@ -51,7 +51,7 @@ Type que doit être `value` :
 * <u>desc</u> : Chaîne de caractère.
 * <u> rbuy & rsell</u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs.
 
-# Open & close 
+## Open & close 
 
 **Trigger :** Regex `\$(close|open)`
 
