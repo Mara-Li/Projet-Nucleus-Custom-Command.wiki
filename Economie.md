@@ -5,8 +5,11 @@ Pour les admins, l'user peut être un reroll, en ajoutant `#`à la place de `use
 
 Toutes ses commandes utilisent des dictionnaires ou des listes, sauf pour l'ouverture / fermeture du shop, qui est une simple entrée de BD.
 
-# Admin
+# Administration : 🧰 
 
+Ces commandes sont uniquement contrôlés et contrôlables par les administrateurs. 
+
+## Management : 
 **Trigger :** Command
 
 **Usage :**
@@ -24,7 +27,7 @@ Toutes ses commandes utilisent des dictionnaires ou des listes, sauf pour l'ouve
 
 
 
-# Item
+## Item 
 
 **Trigger :** Command
 
@@ -48,17 +51,7 @@ Type que doit être `value` :
 * <u>desc</u> : Chaîne de caractère.
 * <u> rbuy & rsell</u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs.
 
-# Store
-
-**Trigger :** Command
-
-**Usage :** `$store (optional page)`
-
-> Montre la boutique.
-> Que la boutique soit fermée ou ouverte, un message sera affiché.
-> S'il y a beaucoup d'objet, l'utilisateur peut indiquer une page.
-
-# Open & close
+## Open & close 
 
 **Trigger :** Regex `\$(close|open)`
 
@@ -68,8 +61,17 @@ Type que doit être `value` :
 > - Si la boutique est fermée, les utilisateurs ne peuvent ni vendre ou acheter.
 > - La boutique aura un message spécial si la boutique est fermée.
 > - Un message est envoyé dans un channel pour indiqué l'ouverture/fermeture de la boutique.
->
->
+
+
+# Store
+
+**Trigger :** Command
+
+**Usage :** `$store (optional page)`
+
+> Montre la boutique.
+> Que la boutique soit fermée ou ouverte, un message sera affiché.
+> S'il y a beaucoup d'objet, l'utilisateur peut indiquer une page.
 
 # Inventaire
 
