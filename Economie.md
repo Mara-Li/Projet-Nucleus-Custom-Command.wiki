@@ -5,11 +5,14 @@ Pour les admins, l'user peut être un reroll, en ajoutant `#`à la place de `use
 
 Toutes ses commandes utilisent des dictionnaires ou des listes, sauf pour l'ouverture / fermeture du shop, qui est une simple entrée de BD.
 
-# Administration : 🧰 
+# Administration : 🧰
 
-Ces commandes sont uniquement contrôlés et contrôlables par les administrateurs. 
+Ces commandes sont uniquement contrôlés et contrôlables par les administrateurs.
 
-## Management : 
+## Management :
+
+Ces commandes permettent de gérer l'économie générale : argent des joueurs, leur inventaire, symbole de la monnaie...
+
 **Trigger :** Command
 
 **Usage :**
@@ -27,7 +30,9 @@ Ces commandes sont uniquement contrôlés et contrôlables par les administrateu
 
 
 
-## Item 
+## Item
+
+Ces commandes permettent de rajouter, modifier, ou supprimer un objet dans la boutique.
 
 **Trigger :** Command
 
@@ -51,7 +56,7 @@ Type que doit être `value` :
 * <u>desc</u> : Chaîne de caractère.
 * <u> rbuy & rsell</u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs.
 
-## Open & close 
+## Open & close
 
 **Trigger :** Regex `\$(close|open)`
 
@@ -79,15 +84,17 @@ Type que doit être `value` :
 
 **Usage :** `$inv (optional page)`
 
+> Affiche l'inventaire du joueur ou du personnage cible.
+
 # Achat et vente :
 
 ## Sell
 
 **Trigger :** Command
 
-**Usage :** `$sell "name" amount`
+**Usage :** `$sell "name" amount
 
-
+> Vend l'objet.
 
 ## Buy
 
@@ -95,7 +102,7 @@ Type que doit être `value` :
 
 **Usage :** `$buy "name" amount`
 
-
+> Achete l'objet
 
 # Money
 
@@ -122,7 +129,7 @@ Type que doit être `value` :
 
 **Trigger :** Command
 
-**Usage :** `$(craft|use) (#nom) (quantité) "nom"`
+**Usage :** `$(add|use) (#nom) (quantité) "nom"`
 
 Pour Use, quantité peut être `all` ce qui permet d'utiliser tous les objets directement.
 
@@ -176,7 +183,7 @@ Pour les rerolls, il faut ajouter `#nom` avant d'indiquer la quantité et le nom
 	-  Les armes : `?search faible arme(s)`
 	-  Les armes biologiques : `?search faible "arme bio"`
 	-  Les analgésiques : `?search faible analgésique`
-  - Pour les objets seuls, ce sont exactement les mêmes variables que pour les objets hauts de gammes. 
+  - Pour les objets seuls, ce sont exactement les mêmes variables que pour les objets hauts de gammes.
 
 > Cette commande permet de récupérer la description (et UNIQUEMENT la description) d'un objet.
 > Elle permet aussi de récupérer les messages avec les catégories d'objets.
