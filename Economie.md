@@ -38,7 +38,7 @@ Ces commandes permettent de rajouter, modifier, ou supprimer un objet dans la bo
 
 **Usage :**
 
-* Add : `$item -add "name" price (none|sellprice) (inf|stockage)(true|false)"description"`
+* Add : `$item -add "name" price (none|sellprice) (inf|stockage)(true|false) rareté "description"`
 * Delete : `$item -delete "name"`
 * Information : `$item -info "name"`
 
@@ -46,7 +46,7 @@ Ces commandes permettent de rajouter, modifier, ou supprimer un objet dans la bo
 >
 > - SII veut dire si l'objet peut apparaître ou non dans l'inventaire du joueur.
 
-* `$item -edit "name" -(price|sell|stock|sii|desc|rbuy|rsell) "value"`
+* `$item -edit "name" -(price|sell|stock|sii|desc|rare|rename|rbuy|rsell) "value"`
 
 Type que doit être `value` :
 * <u>Prix :</u> nombre.
@@ -54,6 +54,8 @@ Type que doit être `value` :
 * <u>Stock</u> :  `inf` ou un nombre
 * <u>SII</u> : true ou false
 * <u>desc</u> : Chaîne de caractère.
+* <u>Rare</u> : Nombre
+* <u>Rename</u> : Chaine de caractère
 * <u> rbuy & rsell</u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs.
 
 ## Open & close
