@@ -78,7 +78,7 @@ Type que doit être `value` :
 
 > Montre la boutique.
 > Que la boutique soit fermée ou ouverte, un message sera affiché.
-> S'il y a beaucoup d'objet, l'utilisateur peut indiquer une page.
+> S'il y a beaucoup d'objet, l'utilisateur peut indiquer une page. De plus, des émoji seront ajouté à la boutique et permettent de changer de page, ou supprimer le message.
 
 # Inventaire
 
