@@ -102,6 +102,14 @@ Type que doit être `value` :
 
 > Vend l'objet.
 
+## Give :
+**Trigger** : Command
+
+**Usage** : 
+* <u> Money </u> : `$give (@user/&reroll) (@joueurdureroll) -money valeur #rerolldonneur`
+* <u> Objet </u> : `$give (@user/&rerollcible) (@joueurdureroll) -objet <nom> (-q value) #rerolldonneur`
+> Les données entre parenthèses sont optionnels, mais il doit toujours avoir une cible, qui peut être un reroll (indiqué par `&`) ou un joueur (sous forme `@mention`. Le second argument permet d'indiquer le joueur ayant le reroll, afin d'obtenir son ID. Les échanges entre reroll et personnage principal d'un même joueur sont évidemment possibles. 
+
 ## Buy
 
 **Trigger :** Command
