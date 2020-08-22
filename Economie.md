@@ -32,32 +32,31 @@ Ces commandes permettent de gérer l'économie générale : argent des joueurs, 
 
 ## Item
 
-Ces commandes permettent de rajouter, modifier, ou supprimer un objet dans la boutique. Il est possible d'indiquer des bornes afin que les prix des objets soient aléatoires. 
+Ces commandes permettent de rajouter, modifier, ou supprimer un objet dans la boutique.
 
 **Trigger :** Command
 
 **Usage :**
 
-* Add : `$item -add "name" pricemin pricemax (none|sellpricemin sellpricemax) (inf|stockage)(true|false) rareté "description"`
+* Add : `$item -add "name" price (none|sellprice) (inf|stockage)(true|false) rareté "description"`
 * Delete : `$item -delete "name"`
 * Information : `$item -info "name"`
 
 > - Attention à la casse.
-> - Dans le cas de sellprice -> none, il faut indiquer 0 sur le deuxième. 
-> - Si vous voulez que le prix **ne soit pas** aléatoire, il faut indiquer 0 sur les deuxièmes valeurs.
+>
 > - SII veut dire si l'objet peut apparaître ou non dans l'inventaire du joueur.
 
 * `$item -edit "name" -(price|sell|stock|sii|desc|rare|rename|rbuy|rsell) "value"`
 
 Type que doit être `value` :
-* <u>Prix :</u> Deux bornes. Pour un prix fixé, mettre 0 sur la deuxième borne.
-* <u>Vendre</u> : `0` ou deux bornes. 
+* <u>Prix :</u> nombre.
+* <u>Vendre</u> : `0` ou un nombre.
 * <u>Stock</u> :  `inf` ou un nombre
 * <u>SII</u> : true ou false
 * <u>desc</u> : Chaîne de caractère.
 * <u>Rare</u> : Nombre
 * <u>Rename</u> : Chaine de caractère
-
+* <u> rbuy & rsell</u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs.
 
 ## Open & close
 
@@ -69,9 +68,6 @@ Type que doit être `value` :
 > - Si la boutique est fermée, les utilisateurs ne peuvent ni vendre ou acheter.
 > - La boutique aura un message spécial si la boutique est fermée.
 > - Un message est envoyé dans un channel pour indiqué l'ouverture/fermeture de la boutique.
-> - Les prix dont le maximum n'est pas 0 seront généré aléatoirement entre les deux bornes fixées.
-> Le stock de la boutique est généré aléatoirement : entre 0 & 10, il n'y a pas de stock, et entre 11 et 15, il y a une quantité limité de 5. Audelà, le stock est considéré comme infini.
-> Le stock retourne à l'infini à chaque rouverture. 
 
 
 # Store
@@ -91,6 +87,7 @@ Type que doit être `value` :
 **Usage :** `$inv (optional page)`
 
 > Affiche l'inventaire du joueur ou du personnage cible.
+> Comme pour le magasin, l'utilisateur peut indiquer une page ou utiliser les émoji. 
 
 # Achat et vente :
 
@@ -101,14 +98,6 @@ Type que doit être `value` :
 **Usage :** `$sell "name" amount
 
 > Vend l'objet.
-
-## Give :
-**Trigger** : Command
-
-**Usage** : 
-* <u> Money </u> : `$give (@user/&reroll) (@joueurdureroll) -money valeur #rerolldonneur`
-* <u> Objet </u> : `$give (@user/&rerollcible) (@joueurdureroll) -objet <nom> (-q value) #rerolldonneur`
-> Les données entre parenthèses sont optionnels, mais il doit toujours avoir une cible, qui peut être un reroll (indiqué par `&`) ou un joueur (sous forme `@mention`. Le second argument permet d'indiquer le joueur ayant le reroll, afin d'obtenir son ID. Les échanges entre reroll et personnage principal d'un même joueur sont évidemment possibles. 
 
 ## Buy
 
