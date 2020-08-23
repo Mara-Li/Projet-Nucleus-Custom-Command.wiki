@@ -38,7 +38,7 @@ Ces commandes permettent de rajouter, modifier, ou supprimer un objet dans la bo
 
 **Usage :**
 
-* Add : `$item -add "name" price (none|sellprice) (inf|stockage)(true|false) rareté "description"`
+* Add : `$item -add "name" pricemin pricemax (sellmin|none) (sellmax|0) (inf|stockage)(true|false) rareté "description"`
 * Delete : `$item -delete "name"`
 * Information : `$item -info "name"`
 
@@ -46,17 +46,16 @@ Ces commandes permettent de rajouter, modifier, ou supprimer un objet dans la bo
 >
 > - SII veut dire si l'objet peut apparaître ou non dans l'inventaire du joueur.
 
-* `$item -edit "name" -(price|sell|stock|sii|desc|rare|rename|rbuy|rsell) "value"`
+* `$item -edit "name" -(price|sell|stock|sii|desc|rare|rename) "value"`
 
 Type que doit être `value` :
-* <u>Prix :</u> nombre.
-* <u>Vendre</u> : `0` ou un nombre.
+* <u>Prix :</u> Prix minimum et prix maximum.
+* <u>Vendre</u> : `0 0` ou un prix minimum et maximum.
 * <u>Stock</u> :  `inf` ou un nombre
 * <u>SII</u> : true ou false
 * <u>desc</u> : Chaîne de caractère.
 * <u>Rare</u> : Nombre
 * <u>Rename</u> : Chaine de caractère
-* <u> rbuy & rsell</u> : Ce sont les deux seules commandes qui ont besoin de deux valeurs : une borne "start" et "end" qui permet de choisir aléatoirement un nombre entre ses deux valeurs.
 
 ## Open & close
 
@@ -87,7 +86,7 @@ Type que doit être `value` :
 **Usage :** `$inv (optional page)`
 
 > Affiche l'inventaire du joueur ou du personnage cible.
-> Comme pour le magasin, l'utilisateur peut indiquer une page ou utiliser les émoji. 
+> Comme pour le magasin, l'utilisateur peut indiquer une page ou utiliser les émoji.
 
 # Achat et vente :
 
@@ -95,9 +94,12 @@ Type que doit être `value` :
 
 **Trigger :** Command
 
-**Usage :** `$sell "name" amount
+**Usage :** `$sell "name" amount`
 
 > Vend l'objet.
+> Pour les composants, name peut être bc/lc/cu/cf/cb
+> La fonction reconnait automatiquement pour les chargeurs, il suffit d'indiquer chargeur + type d'arme.
+
 
 ## Buy
 
@@ -106,6 +108,9 @@ Type que doit être `value` :
 **Usage :** `$buy "name" amount`
 
 > Achete l'objet
+> Pour les composants, name peut être bc/lc/cu/cf/cb
+> La fonction reconnait automatiquement pour les chargeurs, il suffit d'indiquer chargeur + type d'arme.
+
 
 # Money
 
@@ -117,16 +122,26 @@ Type que doit être `value` :
 
 # VN
 
-**Trigger :** Command
+## Add :
 
-**Usage :** `$vn -(add|use) (-armes?|modules?|BC|LC|SF|CU|bc|lc|cb|sf|cu) "value"`
+**Trigger :** Regex ^\$VN \-add
+
+## Use :
+
+**Trigger** : Regex ^\$VN \-use
+
+<br>
+
+**Usage :** `$vn -(add|use) (-armes?|modules?|BC|LC|SF|CU|bc|lc|cb|sf|cu|chargeur) "value" #nom`
 
 **Indication sur la valeur :**
 * <u>Armes & module</u>: nom
-* <u> Implant :</u> Quantité
+* <u> Composants :</u> Quantité
+* <u> Chargeur : </u> Quantité suivi du type d'arme tel que : `valeur (pistolet|fusil|canon)`
 
 > La fonction va mettre à jour le message de l'inventaire à chaque fois que quelqu'un utilise la commande pour éditer cet inventaire.
 > Le message de l'inventaire doit **obligatoirement** être fait par YAGPD.
+> Les objets seront retiré/rajouté dans l'inventaire de la personne qui l'utilise.
 
 # Craft
 
@@ -134,8 +149,9 @@ Type que doit être `value` :
 
 **Usage :** `$(add|use) (#nom) (quantité) "nom"`
 
-Pour Use, quantité peut être `all` ce qui permet d'utiliser tous les objets directement.
-
+> Pour Use, quantité peut être `all` ce qui permet d'utiliser tous les objets directement.
+> La fonction reconnait automatiquement pour les chargeurs, il suffit d'indiquer chargeur + type d'arme.
+> Pour les composants, le nom peut être bc/lc/cu/cf.
 
 
 Pour les rerolls, il faut ajouter `#nom` avant d'indiquer la quantité et le nom.
