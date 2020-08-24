@@ -88,6 +88,18 @@ Type que doit être `value` :
 > Affiche l'inventaire du joueur ou du personnage cible.
 > Comme pour le magasin, l'utilisateur peut indiquer une page ou utiliser les émoji.
 
+
+# Echange :
+
+**Trigger :** Commande
+
+**Usage :** `$give (@mention_cible|&reroll_cible) (@joueur du reroll) <argument> (#reroll_donneur)`
+
+> Les arguments entre parenthèses sont optionnels.
+> En fonction de ce que vous voulez faire, l'argument change :
+> - Donner de l'argent : nombre
+> - Donner un objet : Nom de l'objet + Quantité éventuelle
+
 # Achat et vente :
 
 ## Sell
@@ -142,6 +154,7 @@ Type que doit être `value` :
 > La fonction va mettre à jour le message de l'inventaire à chaque fois que quelqu'un utilise la commande pour éditer cet inventaire.
 > Le message de l'inventaire doit **obligatoirement** être fait par YAGPD.
 > Les objets seront retiré/rajouté dans l'inventaire de la personne qui l'utilise.
+
 
 # Craft
 
