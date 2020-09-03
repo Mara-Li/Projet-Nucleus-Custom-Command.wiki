@@ -117,11 +117,12 @@ Type que doit être `value` :
 
 **Trigger :** Command
 
-**Usage :** `$buy "name" amount`
+**Usage :** `$buy "name" amount (+VN)` 
 
 > Achete l'objet
 > Pour les composants, name peut être bc/lc/cu/cf/cb
 > La fonction reconnait automatiquement pour les chargeurs, il suffit d'indiquer chargeur + type d'arme.
+> `+VN` indique que l'achat doit être remis dans l'inventaire commun. 
 
 
 # Money
