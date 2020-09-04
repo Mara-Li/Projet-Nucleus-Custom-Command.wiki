@@ -28,7 +28,10 @@ Ces commandes permettent de gérer l'économie générale : argent des joueurs, 
 
   > Reset détruit complètement l'inventaire du joueur, quand clean le vide seulement.
 
+* Manage équipement : `$managestuff -(add|remove|reset|initialise)`
 
+> Permet de rajouter (sans passer par les casiers) ou retirer des objets de l'inventaire d'un joueur, tout en vérifiant les emplacements disponibles. 
+> L'initialisation doit se faire pour TOUS les nouveaux joueurs. Elle est primordiale.
 
 ## Item
 
@@ -75,18 +78,11 @@ Type que doit être `value` :
 
 **Usage :** `$store (optional page)`
 
+Pour la pagination : Trigger : Réaction → Added Reaction
+
 > Montre la boutique.
 > Que la boutique soit fermée ou ouverte, un message sera affiché.
 > S'il y a beaucoup d'objet, l'utilisateur peut indiquer une page. De plus, des émoji seront ajouté à la boutique et permettent de changer de page, ou supprimer le message.
-
-# Inventaire
-
-**Trigger :** Command
-
-**Usage :** `$inv (optional page)`
-
-> Affiche l'inventaire du joueur ou du personnage cible.
-> Comme pour le magasin, l'utilisateur peut indiquer une page ou utiliser les émoji.
 
 
 # Echange :
@@ -99,6 +95,24 @@ Type que doit être `value` :
 > En fonction de ce que vous voulez faire, l'argument change :
 > - Donner de l'argent : nombre
 > - Donner un objet : Nom de l'objet + Quantité éventuelle
+
+# Équipement
+
+## Affichage
+
+### Commande
+
+**Trigger : ** Command
+
+**Usage** :** `$stuff (optional page)`
+
+### Pagination
+
+**Trigger : ** Reaction : Added
+
+**Usage** : Les émoji permettent de tourner les pages.
+
+# Casier
 
 # Achat et vente :
 
@@ -119,7 +133,7 @@ Type que doit être `value` :
 
 **Usage :** `$buy "name" amount (+VN)` 
 
-> Achete l'objet
+> Achete l'objet et le met dans votre casier.
 > Pour les composants, name peut être bc/lc/cu/cf/cb
 > La fonction reconnait automatiquement pour les chargeurs, il suffit d'indiquer chargeur + type d'arme.
 > `+VN` indique que l'achat doit être remis dans l'inventaire commun. 
@@ -137,86 +151,21 @@ Type que doit être `value` :
 
 ## Add :
 
-**Trigger :** Regex ^\$VN \-add
+**Trigger :** Regex ^\$VNadd
 
 ## Use :
 
-**Trigger** : Regex ^\$VN \-use
+**Trigger** : Regex ^\$VNuse
 
 <br>
 
-**Usage :** `$vn -(add|use) (-armes?|modules?|BC|LC|SF|CU|bc|lc|cb|sf|cu|chargeur) "value" #nom`
+**Usage :** `$(vnadd|vnuse) (-armes?|modules?|soin(s)|stuff|bc|lc|cb|sf|cu|chargeur) "value" #nom`
 
 **Indication sur la valeur :**
-* <u>Armes & module</u>: nom
+* <u>Armes, module, soin, stuff </u>: nom
 * <u> Composants :</u> Quantité
 * <u> Chargeur : </u> Quantité suivi du type d'arme tel que : `valeur (pistolet|fusil|canon)`
 
 > La fonction va mettre à jour le message de l'inventaire à chaque fois que quelqu'un utilise la commande pour éditer cet inventaire.
 > Le message de l'inventaire doit **obligatoirement** être fait par YAGPD.
-> Les objets seront retiré/rajouté dans l'inventaire de la personne qui l'utilise.
-
-
-# Craft
-
-**Trigger :** Command
-
-**Usage :** `$(add|use) (#nom) (quantité) "nom"`
-
-> Pour Use, quantité peut être `all` ce qui permet d'utiliser tous les objets directement.
-> La fonction reconnait automatiquement pour les chargeurs, il suffit d'indiquer chargeur + type d'arme.
-> Pour les composants, le nom peut être bc/lc/cu/cf.
-
-
-Pour les rerolls, il faut ajouter `#nom` avant d'indiquer la quantité et le nom.
-
-> Permet à l'utilisateur de se rajouter à lui ou à un reroll un objet qui ne se trouve pas forcément dans le store. Si l'objet se trouve déjà dans son inventaire, alors il augmente la quantité.
->
-> Cette dernière est d'ailleurs optionnelle. Non précisé, elle sera de 1. La commande `$use` permet de retirer l'objet de l'inventaire, en précisant un montant ou non.
->
-> Le bot est sensible aux fautes d'orthographes et de frappes. Il est donc possible que vous ayez un affichage doublé pour le même objet si vous avez fait une erreur d''orthographe ou de frappe.
->
-> *Il est impossible de vérifier toutes les orthographes possibles pour chaque objet, faites donc attention.*
->
-> Le bot n'est pas sensible à la casse : une fonction permet de mettre automatiquement la première lettre en majuscule, c'est ce qui est fait ici.
-
-# Recherche :
-
-**Trigger** : Regex `?search`
-
-**Usage** : BEAUCOUP.
--  **Inventaire** : `?search inventaire`
-- **Composant** : `?search composant`
-  - Biocomposant : `?search bc`
-	- Cellule bionotropique : `?search cb`
-  - Cellule cytomorphe : `?search lc`
-  - Substrat ferreux : `?search sf`
-  - Composant universel : `?search cu`
-- **Analgésique** : `?search analgésique`
-	- Rixolam : `?search rixolam`
-	- Bandage : `?search bandage(s)`
-	- Eufyrusant : `?search eufy(rusant)`
-	- Implant : `?search "Implant(s) temporaire(s)"`
-	- Soma : `?search soma`
-	- Injection Eufyrusant : `?search Eufy(rusant)`
-	- Sirop de betapropyl : `?search (sirop|betapropyl|("sirop de betapropyl"))`
-	- Xenox : `?search xenox`
-- **Armes biologiques** : `?search "Arme biologique"`
-	-  Grenade Nécrotique : `?search (grenade|grenade nécrotique|nécro)`
-	-  Liquide antifongique :`?search (antifongique|liquide|"liquide antifongique")`
-	-  Gaz anesthésiant de combat : `?search (anesthésiant|gaz|"gaz anesthésiant")`
-	-  Sang Etherique : `?search ("sang éthérique"|sang|éthérique)`
-	-  Huile carotoxinique : `?search (huile|carotonixique|caro|"huile carotoxinique")`
-	-  Huile digestive : `?search (huile|digestive|"huile digestive"`
-- **Armes** : `?search arme`
-- **Modules** : `?search module`
-- **Implants** : `?search implants`
-- **Charges** : `?search charge`
-- **Objet à bas coût** : `?search faible`
-	-  Les armes : `?search faible arme(s)`
-	-  Les armes biologiques : `?search faible "arme bio"`
-	-  Les analgésiques : `?search faible analgésique`
-  - Pour les objets seuls, ce sont exactement les mêmes variables que pour les objets hauts de gammes.
-
-> Cette commande permet de récupérer la description (et UNIQUEMENT la description) d'un objet.
-> Elle permet aussi de récupérer les messages avec les catégories d'objets.
+> Les objets seront retiré/rajouté dans le casier de la personne qui l'utilise.
