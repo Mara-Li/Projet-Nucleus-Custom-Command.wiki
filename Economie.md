@@ -22,13 +22,13 @@ Ces commandes permettent de gérer l'économie générale : argent des joueurs, 
 
 * Symbol : `$symbol <symbol>`
 
-* Manage inventory : `$manageinv -(add|remove|set) user item amount`
+* Manage inventory : `$manageinv -(add|remove|set) user (@rerollaccount) item amount`
 
-* Reset/clean inventory : `$manageinv -(reset|clean) user`
+* Reset/clean inventory : `$manageinv -(reset|clean) user (@rerollaccount)`
 
   > Reset détruit complètement l'inventaire du joueur, quand clean le vide seulement.
 
-* Manage équipement : `$managestuff -(add|remove|reset|initialise)`
+* Manage équipement : `$managestuff -(add|rm|reset|init) user (@user_reroll) item amount`
 
 > Permet de rajouter (sans passer par les casiers) ou retirer des objets de l'inventaire d'un joueur, tout en vérifiant les emplacements disponibles. 
 > L'initialisation doit se faire pour TOUS les nouveaux joueurs. Elle est primordiale.
@@ -104,7 +104,7 @@ Pour la pagination : Trigger : Réaction → Added Reaction
 
 **Trigger : ** Command
 
-**Usage** :** `$stuff (optional page)`
+**Usage** :** `$inv (optional page)`
 
 ### Pagination
 
@@ -113,6 +113,26 @@ Pour la pagination : Trigger : Réaction → Added Reaction
 **Usage** : Les émoji permettent de tourner les pages.
 
 # Casier
+
+  ## Equiper : 
+
+**Trigger** : Commande
+
+**Usage** : `$equip "objet" (quantité)`
+
+> Retire du casier l'objet ciblé et l'équipe. 
+> Compte les places restantes. 
+> Les composants ne prennent pas de place et sont reconnus par leurs initiales.
+> Les armes sont reconnues par leur types.
+> Les sacs sont reconnus par leurs noms "simples" : nul besoin de rajouter le sigle "[E]".
+
+  ## Ranger : 
+
+**Trigger** : Commande
+
+**Usage** : `$ranger "objet" (quantité)`
+
+> Comme précédemment, mais en inversé : Retire un objet de l'inventaire et le remet dans le casier, tout en comptant les places restantes.
 
 # Achat et vente :
 

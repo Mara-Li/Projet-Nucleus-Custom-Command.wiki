@@ -32,17 +32,28 @@ Les commandes de craft sont en lien avec celles de l'économie, mais sont profon
 
 **Trigger** : Commande
 
-**Usage** : `$craft "objet" (q[1-100]) (+VN|-inv) (-bdg) (-cu) (#reroll)`
+**Usage** : `$craft "objet" (q[1-100]) (+VN|-case) (-bdg) (-cu) (#reroll)`
 
-L'objet est automatiquement mis dans l'inventaire du crafteur.
+L'objet est automatiquement mis dans le casier du crafteur.
 > - Permet de créer un objet.
 > - Les arguments entre parenthèses sont optionnels.
 > - `q` est un regex, pour indiquer une quantité elle doit être écriture comme suit : `q20` ou encore `q10`.
 > - `+VN `permet d'utiliser à la fois votre inventaire et celui du vaisseau, d'où le "+"
-> `-inv` permet d'utiliser uniquement l'inventaire du Nucleus.
+> `-case` permet d'utiliser uniquement l'inventaire du Nucleus.
 > `-bdg` permet d'indiquer que l'objet est un objet bas de gamme, pour rajouter une écriture précise sur ces objets.
 > De même, si le nom de l'objet contient "chargeur", il sera réécrit de manière précise.
 > `-cu` permet d'utiliser un composant universel pour crafter automatiquement l'objet.
+
+*Note : La commande est séparée en deux à cause de la longueur. La commande contenant uniquement VN aura pour trigger un regex : `^\$craft`*
+
+# Craft - BDG : 
+
+**Trigger** : Commande
+
+**Usage** : `$bdg "objet" (q[1-100]) (-cu) (#reroll)`
+> Si l'utilisateur de la commande a l'autorisation, il peut fabriquer un objet à partir des composants de son inventaire.
+> L'objet se met donc dans l'inventaire de l'utilisateur.
+> Fabrique **uniquement** des objets "bas de gamme".
 
 # Recycle :
 

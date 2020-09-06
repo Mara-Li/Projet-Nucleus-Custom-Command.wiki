@@ -128,3 +128,44 @@ Pour récupérer un message d'un autre channel : `$content -chan <id> <message i
 > Permet de récupérer, en format "code" le contenu d'un message, qui peut être un embed ou un message "normal".
 > Attention, la commande bug sur les messages contenant à la fois un embed et un message texte.
 > Le message va se supprimer après 3 minutes. Pratique sur les gros sujets très suivi.
+
+# Recherche :
+
+**Trigger** : Regex `?search`
+
+**Usage** : BEAUCOUP.
+-  **Inventaire** : `?search inventaire`
+- **Composant** : `?search composant`
+  - Biocomposant : `?search bc`
+	- Cellule bionotropique : `?search cb`
+  - Cellule cytomorphe : `?search lc`
+  - Substrat ferreux : `?search sf`
+  - Composant universel : `?search cu`
+- **Analgésique** : `?search analgésique`
+	- Rixolam : `?search rixolam`
+	- Bandage : `?search bandage(s)`
+	- Eufyrusant : `?search eufy(rusant)`
+	- Implant : `?search "Implant(s) temporaire(s)"`
+	- Soma : `?search soma`
+	- Injection Eufyrusant : `?search Eufy(rusant)`
+	- Sirop de betapropyl : `?search (sirop|betapropyl|("sirop de betapropyl"))`
+	- Xenox : `?search xenox`
+- **Armes biologiques** : `?search "Arme biologique"`
+	-  Grenade Nécrotique : `?search (grenade|grenade nécrotique|nécro)`
+	-  Liquide antifongique :`?search (antifongique|liquide|"liquide antifongique")`
+	-  Gaz anesthésiant de combat : `?search (anesthésiant|gaz|"gaz anesthésiant")`
+	-  Sang Etherique : `?search ("sang éthérique"|sang|éthérique)`
+	-  Huile carotoxinique : `?search (huile|carotonixique|caro|"huile carotoxinique")`
+	-  Huile digestive : `?search (huile|digestive|"huile digestive"`
+- **Armes** : `?search arme`
+- **Modules** : `?search module`
+- **Implants** : `?search implants`
+- **Charges** : `?search charge`
+- **Objet à bas coût** : `?search faible`
+	-  Les armes : `?search faible arme(s)`
+	-  Les armes biologiques : `?search faible "arme bio"`
+	-  Les analgésiques : `?search faible analgésique`
+  - Pour les objets seuls, ce sont exactement les mêmes variables que pour les objets hauts de gammes.
+
+> Cette commande permet de récupérer la description (et UNIQUEMENT la description) d'un objet.
+> Elle permet aussi de récupérer les messages avec les catégories d'objets.
